@@ -42,25 +42,6 @@ I enjoy transforming raw data into meaningful information that helps businesses 
 
 ---
 
-## 📂 Featured Projects
-
-### 1. E-Commerce Sales Analysis
-- Performed data cleaning and preprocessing.
-- Conducted Exploratory Data Analysis (EDA).
-- Analyzed monthly revenue, city-wise sales, and product categories.
-- Created an interactive Power BI dashboard.
-- Extracted business insights to support decision-making.
-
-### 2. Customer Churn Analysis
-- Cleaned and prepared customer data.
-- Performed EDA using Python.
-- Used PostgreSQL to analyze customer churn.
-- Calculated churn rate and customer retention metrics.
-- Developed an interactive Power BI dashboard.
-- Identified factors affecting customer churn.
-
----
-
 ## 📜 Certifications
 
 - Python Certification – BeInCarier Genie
@@ -77,15 +58,9 @@ I enjoy transforming raw data into meaningful information that helps businesses 
 
 ---
 
-## 🤝 Connect With Me
 
-- **GitHub:** [Arun Singh Jadon](https://github.com/Arunsinghjadon)
-- **LinkedIn:** [Arun Singh Jadon](https://www.linkedin.com/in/arun-singh-jadon-342b34352/)
+### 📫 Connect with Me
 
----
-
-### 💡 My Goal
-
-To start my career as a Data Analyst, continuously improve my analytical skills, and use data to solve real-world business problems.
-
-**"Turning Data into Insights, and Insights into Decisions."**
+* *Contact:* 7566090120
+* *Email:* jadonarunsingh50@gmail.com
+* *Location:* Jaipur, Rajasthan 302017
